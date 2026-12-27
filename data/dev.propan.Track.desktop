@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=Propan Track
+Name[ru]=Propan Track
+Comment=Create cards for the tracks you’re listening to
+Comment[ru]=Создавайте карточки треков, которые слушаете
+Comment[de]=Erstelle Karten zu den Titeln, die du gerade hörst
+Comment[es]=Crea tarjetas de las canciones que escuchas
+Comment[fr]=Créez des cartes pour les morceaux que vous écoutez
+Keywords=music;song;cover;PNG;MPRIS;
+Keywords[ru]=музыка;песня;обложка;PNG;MPRIS;
+Keywords[de]=Musik;Lied;Cover;PNG;MPRIS;
+Keywords[es]=música;canción;portada;PNG;MPRIS;
+Keywords[fr]=musique;chanson;pochette;PNG;MPRIS;
+Exec=propan-track
+Icon=dev.propan.Track
+Terminal=false
+Categories=AudioVideo;Audio;GTK;
+StartupNotify=true
+X-GNOME-UsesNotifications=false

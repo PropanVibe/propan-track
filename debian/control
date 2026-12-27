@@ -1,0 +1,31 @@
+Source: propan-track
+Section: sound
+Priority: optional
+Maintainer: PropanVibe <propanvibe@gmail.com>
+Build-Depends: debhelper-compat (= 13), python3 (>= 3.10), gettext
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/PropanVibe/propan-track
+Vcs-Browser: https://github.com/PropanVibe/propan-track
+Vcs-Git: https://github.com/PropanVibe/propan-track.git
+
+Package: propan-track
+Architecture: all
+Recommends: libgtk-3-bin
+Suggests: gnome-settings-daemon
+Depends: ${misc:Depends},
+         python3 (>= 3.10),
+         python3-gi,
+         gir1.2-gtk-4.0 (>= 4.16),
+         gir1.2-adw-1 (>= 1.5),
+         gir1.2-gdkpixbuf-2.0,
+         librsvg2-common,
+         gir1.2-pango-1.0,
+         gir1.2-soup-3.0,
+         gir1.2-playerctl-2.0
+Description: create shareable cards for the current track
+ Propan Track shows the title, artist and available cover art from
+ compatible media players and browsers on a single card.
+ .
+ Copy the card into a message, save it as a PNG or copy a track link
+ when available. You can also save the cover art separately.

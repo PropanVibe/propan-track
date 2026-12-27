@@ -1,0 +1,16 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	./scripts/catalogs.py build
+
+execute_after_dh_auto_clean:
+	rm -rf build/locale
+
+override_dh_auto_test:
+	./scripts/check.sh pure
+
+execute_after_dh_install:
+	find debian/propan-track/usr/share/propan-track -type d -name "__pycache__" -prune -exec rm -rf {} +

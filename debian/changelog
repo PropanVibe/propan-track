@@ -1,0 +1,7 @@
+propan-track (1.0.0-1) trixie; urgency=medium
+
+  * Prepare the first public release of Propan Track.
+  * Clarify player selection, cover handling, system dependencies
+    and how to report potential security issues.
+
+ -- PropanVibe <propanvibe@gmail.com>  Sun, 27 Dec 2026 20:00:48 +0000

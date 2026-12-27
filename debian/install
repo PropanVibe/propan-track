@@ -1,0 +1,6 @@
+propan_track usr/share/propan-track
+debian/launcher/propan-track usr/bin
+data/dev.propan.Track.desktop usr/share/applications
+data/dev.propan.Track.svg usr/share/icons/hicolor/scalable/apps
+build/locale usr/share
+data/dev.propan.Track.metainfo.xml usr/share/metainfo

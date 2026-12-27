@@ -1,0 +1,617 @@
+# Propan Track
+# SPDX-License-Identifier: MPL-2.0
+msgid ""
+msgstr ""
+"Project-Id-Version: propan-track\n"
+"PO-Revision-Date: 2026-12-15 06:36+0300\n"
+"Last-Translator: Propan\n"
+"Language-Team: es\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: propan_track/localization.py
+msgctxt "PNG filename"
+msgid "Cover"
+msgstr "Portada"
+
+#: propan_track/localization.py
+msgctxt "PNG filename"
+msgid "Card"
+msgstr "Tarjeta"
+
+#: propan_track/services/mpris.py
+msgid "Could not start looking for sources"
+msgstr "No se pudo iniciar la búsqueda de fuentes"
+
+#: propan_track/services/shortcut.py
+msgid "In the GNOME extension settings"
+msgstr "En los ajustes de la extensión de GNOME"
+
+#: propan_track/services/shortcut.py
+msgid "GNOME — Show Applications"
+msgstr "GNOME — Mostrar aplicaciones"
+
+#: propan_track/services/shortcut.py
+#, python-brace-format
+msgid "GNOME — {action}"
+msgstr "GNOME — {action}"
+
+#: propan_track/services/shortcut.py
+msgid "GNOME Settings"
+msgstr "Configuración de GNOME"
+
+#: propan_track/services/shortcut.py
+msgid "Another custom shortcut"
+msgstr "Otro atajo personalizado"
+
+#: propan_track/ui/actions.py
+msgid "Card actions"
+msgstr "Acciones de la tarjeta"
+
+#: propan_track/ui/actions.py
+msgid "Copied"
+msgstr "Copiado"
+
+#: propan_track/ui/actions.py
+msgid "Preparing…"
+msgstr "Preparando…"
+
+#: propan_track/ui/actions.py
+msgid "Open menu"
+msgstr "Abrir menú"
+
+#: propan_track/ui/card.py
+msgid "Nothing playing"
+msgstr "No hay nada en reproducción"
+
+#: propan_track/ui/card.py
+msgid "Play a track in a player or browser"
+msgstr "Reproduzca una pista en el reproductor o el navegador"
+
+#: propan_track/ui/card.py
+msgid "No track details"
+msgstr "No hay datos de la pista"
+
+#: propan_track/ui/card.py
+msgid "The player has not sent a title yet"
+msgstr "El reproductor aún no ha enviado el título"
+
+#: propan_track/ui/card.py propan_track/ui/dialogs.py
+msgid "Album"
+msgstr "Álbum"
+
+#: propan_track/ui/card.py
+msgid "Duration"
+msgstr "Duración"
+
+#: propan_track/ui/card.py
+msgid "Artists"
+msgstr "Artistas"
+
+#: propan_track/ui/card.py propan_track/ui/dialogs.py
+msgid "Artist"
+msgstr "Artista"
+
+#: propan_track/ui/card.py
+msgid "Track title"
+msgstr "Título de la pista"
+
+#: propan_track/ui/card.py
+msgid "Loading cover art"
+msgstr "Cargando portada"
+
+#: propan_track/ui/card.py
+msgid "Cover art"
+msgstr "Portada"
+
+#: propan_track/ui/card.py
+msgid "No cover art"
+msgstr "Sin portada"
+
+#: propan_track/ui/card.py
+msgid "Track card"
+msgstr "Tarjeta de la pista"
+
+#: propan_track/ui/card.py
+msgid "Source status"
+msgstr "Estado de la fuente"
+
+#: propan_track/ui/dialogs.py
+msgid "Close"
+msgstr "Cerrar"
+
+#: propan_track/ui/dialogs.py
+msgid "Copy version"
+msgstr "Copiar versión"
+
+#: propan_track/ui/dialogs.py
+msgid "Version copied"
+msgstr "Versión copiada"
+
+#: propan_track/ui/dialogs.py
+msgid "Could not copy the version."
+msgstr "No se pudo copiar la versión."
+
+#: propan_track/ui/dialogs.py
+msgid "Source code"
+msgstr "Código fuente"
+
+#: propan_track/ui/dialogs.py
+msgid "Support the project"
+msgstr "Apoyar el proyecto"
+
+#: propan_track/ui/dialogs.py
+msgid "Music worth sharing"
+msgstr "Música que quieres compartir"
+
+#: propan_track/ui/dialogs.py
+msgid "Developer"
+msgstr "Desarrollador"
+
+#: propan_track/ui/dialogs.py
+msgid "Version"
+msgstr "Versión"
+
+#: propan_track/ui/dialogs.py propan_track/ui/window.py
+msgid "About"
+msgstr "Acerca de"
+
+#: propan_track/ui/dialogs.py
+msgid "Keyboard shortcut"
+msgstr "Atajo de teclado"
+
+#: propan_track/ui/dialogs.py
+msgid "Title"
+msgstr "Título"
+
+#: propan_track/ui/dialogs.py
+msgid "Edit details"
+msgstr "Editar datos"
+
+#: propan_track/ui/dialogs.py
+msgid "Changes apply only to this card."
+msgstr "Los cambios solo se aplican a esta tarjeta."
+
+#: propan_track/ui/dialogs.py propan_track/ui/shortcut.py
+msgid "Apply"
+msgstr "Aplicar"
+
+#: propan_track/ui/dialogs.py
+msgid "Could not open the browser"
+msgstr "No se pudo abrir el navegador"
+
+#: propan_track/ui/dialogs.py
+msgid "Could not open the PNG. Check your image viewer."
+msgstr "No se pudo abrir el PNG. Compruebe el visor de imágenes."
+
+#: propan_track/ui/dialogs.py
+msgid "Could not open the PNG. The file is unavailable."
+msgstr "No se pudo abrir el PNG. El archivo no está disponible."
+
+#: propan_track/ui/dialogs.py
+msgid "PNG preview"
+msgstr "Vista previa del PNG"
+
+#: propan_track/ui/dialogs.py
+msgid "The text on the card is shortened. You can copy the full text separately."
+msgstr "Se ha acortado el texto de la tarjeta. Puede copiar el texto completo por separado."
+
+#: propan_track/ui/dialogs.py
+msgid "Save…"
+msgstr "Guardar…"
+
+#: propan_track/ui/dialogs.py propan_track/ui/shortcut.py
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: propan_track/ui/dialogs.py propan_track/ui/window.py
+msgid "Save cover art"
+msgstr "Guardar portada"
+
+#: propan_track/ui/dialogs.py propan_track/ui/window.py
+msgid "Save card"
+msgstr "Guardar tarjeta"
+
+#: propan_track/ui/dialogs.py
+msgid "Could not select a file"
+msgstr "No se pudo seleccionar un archivo"
+
+#: propan_track/ui/dialogs.py
+msgid "Confirm PNG file name"
+msgstr "Confirme el nombre del archivo PNG"
+
+#: propan_track/ui/dialogs.py
+msgid "Cover art saved"
+msgstr "Portada guardada"
+
+#: propan_track/ui/dialogs.py
+msgid "Card saved"
+msgstr "Tarjeta guardada"
+
+#: propan_track/ui/dialogs.py
+msgid "Could not write the PNG"
+msgstr "No se pudo escribir el PNG"
+
+#: propan_track/ui/dialogs.py
+msgid "Check the file name and write permissions or choose another folder."
+msgstr "Compruebe el nombre del archivo y los permisos de escritura o elija otra carpeta."
+
+#: propan_track/ui/dialogs.py
+msgid "Choose file…"
+msgstr "Elegir archivo…"
+
+#: propan_track/ui/shortcut.py
+msgid "Press a keyboard shortcut"
+msgstr "Pulse un atajo de teclado"
+
+#: propan_track/ui/shortcut.py
+msgid "Unassigned"
+msgstr "Sin asignar"
+
+#: propan_track/ui/shortcut.py
+msgid "Keyboard settings"
+msgstr "Ajustes del teclado"
+
+#: propan_track/ui/shortcut.py
+msgid "Disable shortcut"
+msgstr "Desactivar atajo"
+
+#: propan_track/ui/shortcut.py
+#, python-brace-format
+msgid "{keys}. {warning}"
+msgstr "{keys}. {warning}"
+
+#: propan_track/ui/shortcut_text.py
+msgid ""
+"Press Super, Ctrl or Alt\n"
+"with a letter, number or F1⁠–⁠F12."
+msgstr ""
+"Pulse Super, Ctrl o Alt\n"
+"con una letra, número o F1⁠–⁠F12."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Release the keys."
+msgstr "Suelte las teclas."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Add Super, Ctrl or Alt."
+msgstr "Añada Super, Ctrl o Alt."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Several keys pressed. Try the shortcut again."
+msgstr "Ha pulsado varias teclas. Vuelva a introducir el atajo."
+
+#: propan_track/ui/shortcut_text.py
+msgid "GNOME denied keyboard capture."
+msgstr "GNOME denegó la captura del teclado."
+
+#: propan_track/ui/shortcut_text.py
+msgid ""
+"To disable the shortcut,\n"
+"click “Apply”."
+msgstr ""
+"Para desactivar el atajo,\n"
+"pulse «Aplicar»."
+
+#: propan_track/ui/shortcut_text.py
+msgid "The setting changed. Close and reopen this dialog."
+msgstr "El ajuste ha cambiado. Cierre y vuelva a abrir este diálogo."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Set the shortcut in GNOME keyboard settings."
+msgstr "Defina el atajo en los ajustes del teclado de GNOME."
+
+#: propan_track/ui/shortcut_text.py
+msgid "The shortcut changed. Check the current setting."
+msgstr "El atajo ha cambiado. Compruebe el ajuste actual."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Shortcut already in use"
+msgstr "El atajo ya está en uso"
+
+#: propan_track/ui/shortcut_text.py
+msgid "Could not check GNOME shortcuts. Try again."
+msgstr "No se pudieron comprobar los atajos de GNOME. Inténtelo de nuevo."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Could not identify the key. Try a different layout or shortcut."
+msgstr "No se pudo identificar la tecla. Pruebe otra distribución u otro atajo."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Could not save the shortcut. Try again."
+msgstr "No se pudo guardar el atajo. Inténtelo de nuevo."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Could not confirm the rollback. Check the shortcut in GNOME Settings."
+msgstr "No se pudo confirmar la reversión. Compruebe el atajo en la configuración de GNOME."
+
+#: propan_track/ui/shortcut_text.py
+msgid "This shortcut is reserved for text editing, windows or the system."
+msgstr "Este atajo está reservado para editar texto, gestionar ventanas o usar el sistema."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Use a letter, number or F1–F12 with Super, Ctrl or Alt."
+msgstr "Use una letra, un número o F1–F12 con Super, Ctrl o Alt."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Check that Propan Track is installed and listed in the applications menu."
+msgstr "Compruebe que Propan Track está instalado y figura en el menú de aplicaciones."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Keyboard shortcuts require GNOME. Open keyboard settings."
+msgstr "Los atajos requieren GNOME. Abra los ajustes del teclado."
+
+#: propan_track/ui/shortcut_text.py
+msgid "This entry is already in use. Check keyboard settings."
+msgstr "Esta entrada ya está en uso. Compruebe los ajustes del teclado."
+
+#: propan_track/ui/shortcut_text.py
+msgid "GNOME Settings manages this shortcut."
+msgstr "Este atajo se gestiona en la configuración de GNOME."
+
+#: propan_track/ui/shortcut_text.py
+msgid "System settings prevent changes to shortcuts."
+msgstr "La configuración del sistema impide modificar los atajos."
+
+#: propan_track/ui/shortcut_text.py
+msgid "Open Keyboard in System Settings."
+msgstr "Abra «Teclado» en la configuración del sistema."
+
+#: propan_track/ui/shortcut_text.py
+#, python-brace-format
+msgid ""
+"{message}.\n"
+"{owner}"
+msgstr ""
+"{message}.\n"
+"{owner}"
+
+#: propan_track/ui/window.py
+msgid "Text with link"
+msgstr "Texto con enlace"
+
+#: propan_track/ui/window.py
+msgid "Copy link"
+msgstr "Copiar enlace"
+
+#: propan_track/ui/window.py
+msgid "No sources"
+msgstr "Sin fuentes"
+
+#: propan_track/ui/window.py
+msgid "Playing"
+msgstr "Suena"
+
+#: propan_track/ui/window.py
+msgid "Paused"
+msgstr "En pausa"
+
+#: propan_track/ui/window.py
+msgid "Stopped"
+msgstr "Detenido"
+
+#: propan_track/ui/window.py
+msgid "Source closed"
+msgstr "Fuente cerrada"
+
+#: propan_track/ui/window.py
+msgid "Copy text"
+msgstr "Copiar texto"
+
+#: propan_track/ui/window.py
+msgid "Text formats, search and source"
+msgstr "Formatos de texto, búsqueda y fuente"
+
+#: propan_track/ui/window.py
+msgid "Copy text to the clipboard"
+msgstr "Copiar texto al portapapeles"
+
+#: propan_track/ui/window.py
+msgid "Copy card"
+msgstr "Copiar tarjeta"
+
+#: propan_track/ui/window.py
+msgid "Card and cover art"
+msgstr "Tarjeta y portada"
+
+#: propan_track/ui/window.py
+msgid "Copy PNG image to the clipboard"
+msgstr "Copiar imagen PNG al portapapeles"
+
+#: propan_track/ui/window.py
+msgid "Main menu"
+msgstr "Menú principal"
+
+#: propan_track/ui/window.py
+msgid "Back to current track"
+msgstr "Volver a la pista actual"
+
+#: propan_track/ui/window.py
+msgid "Open"
+msgstr "Abrir"
+
+#: propan_track/ui/window.py
+msgid "Open saved PNG"
+msgstr "Abrir PNG guardado"
+
+#: propan_track/ui/window.py
+msgid "Back"
+msgstr "Volver"
+
+#: propan_track/ui/window.py
+msgid "Selected"
+msgstr "Selección"
+
+#: propan_track/ui/window.py
+msgid "Edited"
+msgstr "Edición"
+
+#: propan_track/ui/window.py
+msgid "Held"
+msgstr "Fijada"
+
+#: propan_track/ui/window.py
+msgid "Done"
+msgstr "Listo"
+
+#: propan_track/ui/window.py
+msgid "Saved"
+msgstr "Guardado"
+
+#: propan_track/ui/window.py
+msgid "Keyboard shortcut…"
+msgstr "Atajo de teclado…"
+
+#: propan_track/ui/window.py
+msgid "Quit"
+msgstr "Salir"
+
+#: propan_track/ui/window.py
+msgid "Copy cover art"
+msgstr "Copiar portada"
+
+#: propan_track/ui/window.py
+msgid "Source closed. Choose another source."
+msgstr "La fuente se ha cerrado. Elija otra."
+
+#: propan_track/ui/window.py
+msgid "Automatic"
+msgstr "Automática"
+
+#: propan_track/ui/window.py
+msgid "Hold card"
+msgstr "Fijar tarjeta"
+
+#: propan_track/ui/window.py
+msgid "Edit details…"
+msgstr "Editar datos…"
+
+#: propan_track/ui/window.py
+msgid "Reset edits"
+msgstr "Deshacer cambios"
+
+#: propan_track/ui/window.py
+msgid "Open source"
+msgstr "Abrir fuente"
+
+#: propan_track/ui/window.py
+msgid "Search in browser"
+msgstr "Buscar en el navegador"
+
+#: propan_track/ui/window.py
+msgid "Text selected. Press Escape to refresh the card."
+msgstr "Texto seleccionado. Pulse Esc para actualizar la tarjeta."
+
+#: propan_track/ui/window.py
+msgid "Details edited"
+msgstr "Datos editados"
+
+#: propan_track/ui/window.py
+msgid "Card held"
+msgstr "Tarjeta fijada"
+
+#: propan_track/ui/window.py
+msgid "Text selected"
+msgstr "Texto seleccionado"
+
+#: propan_track/ui/window.py
+msgid "Clear the selection and show the latest details"
+msgstr "Quitar la selección y mostrar los datos actuales"
+
+#: propan_track/ui/window.py
+msgid "Release the track details and cover art. Playback will not change."
+msgstr "Dejar de fijar los datos y la portada. La reproducción no cambiará."
+
+#: propan_track/ui/window.py
+#, python-brace-format
+msgid ""
+"Back to current track · {source}\n"
+"{description}"
+msgstr ""
+"Volver a la pista actual · {source}\n"
+"{description}"
+
+#: propan_track/ui/window.py
+msgid "Source"
+msgstr "Fuente"
+
+#: propan_track/ui/window.py
+msgid "Select source"
+msgstr "Elegir fuente"
+
+#: propan_track/ui/window.py
+#, python-brace-format
+msgid "{message}. Open it from the header bar."
+msgstr "{message}. Puede abrirlo desde la barra superior."
+
+#: propan_track/ui/window.py
+#, python-brace-format
+msgid "{message}. Open it from the main menu."
+msgstr "{message}. Puede abrirlo desde el menú principal."
+
+#: propan_track/ui/window.py
+msgid "Text copied"
+msgstr "Texto copiado"
+
+#: propan_track/ui/window.py
+msgid "Could not copy the text. Try again."
+msgstr "No se pudo copiar el texto. Inténtelo de nuevo."
+
+#: propan_track/ui/window.py
+msgid "Could not prepare the cover art. Try again."
+msgstr "No se pudo preparar la portada. Inténtelo de nuevo."
+
+#: propan_track/ui/window.py
+msgid "Could not prepare the card. Try again."
+msgstr "No se pudo preparar la tarjeta. Inténtelo de nuevo."
+
+#: propan_track/ui/window.py
+msgid "Cover art copied"
+msgstr "Portada copiada"
+
+#: propan_track/ui/window.py
+msgid "Copied the cover art from before the card update"
+msgstr "Se copió la portada anterior a la actualización de la tarjeta"
+
+#: propan_track/ui/window.py
+msgid "Copied the card with shortened text and the previous cover art"
+msgstr "Se copió la tarjeta con texto abreviado y la portada anterior"
+
+#: propan_track/ui/window.py
+msgid "Copied the card with the previous cover art"
+msgstr "Se copió la tarjeta con la portada anterior"
+
+#: propan_track/ui/window.py
+msgid "Copied the previous track’s card with shortened text"
+msgstr "Se copió la tarjeta de la pista anterior con texto abreviado"
+
+#: propan_track/ui/window.py
+msgid "Copied the previous track’s card"
+msgstr "Se copió la tarjeta de la pista anterior"
+
+#: propan_track/ui/window.py
+msgid "Card copied with shortened text"
+msgstr "Tarjeta copiada con texto abreviado"
+
+#: propan_track/ui/window.py
+msgid "Card copied"
+msgstr "Tarjeta copiada"
+
+#: propan_track/ui/window.py
+msgid "Could not copy the cover art. Try again."
+msgstr "No se pudo copiar la portada. Inténtelo de nuevo."
+
+#: propan_track/ui/window.py
+msgid "Could not copy the card. Try again."
+msgstr "No se pudo copiar la tarjeta. Inténtelo de nuevo."
+
+#: data/dev.propan.Track.desktop
+msgid "Create cards for the tracks you’re listening to"
+msgstr "Crea tarjetas de las canciones que escuchas"
+
+#: data/dev.propan.Track.desktop
+msgid "music;song;cover;PNG;MPRIS;"
+msgstr "música;canción;portada;PNG;MPRIS;"

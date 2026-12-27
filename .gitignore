@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/files
+debian/propan-track/
+debian/propan-track.substvars
+debian/*.debhelper.log
+*.deb
+*.tar.gz
+*.tar.xz
+.DS_Store

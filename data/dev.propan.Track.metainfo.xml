@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>dev.propan.Track.desktop</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MPL-2.0</project_license>
+  <name>Propan Track</name>
+  <developer id="dev.propan">
+    <name>PropanVibe</name>
+  </developer>
+  <launchable type="desktop-id">dev.propan.Track.desktop</launchable>
+  <url type="homepage">https://github.com/PropanVibe/propan-track</url>
+  <url type="vcs-browser">https://github.com/PropanVibe/propan-track</url>
+  <content_rating type="oars-1.1">
+    <content_attribute id="social-info">mild</content_attribute>
+  </content_rating>
+  <summary>Create cards for the tracks you’re listening to</summary>
+  <summary xml:lang="ru">Создавайте карточки треков, которые слушаете</summary>
+  <summary xml:lang="de">Erstelle Karten zu den Titeln, die du gerade hörst</summary>
+  <summary xml:lang="es">Crea tarjetas de las canciones que escuchas</summary>
+  <summary xml:lang="fr">Créez des cartes pour les morceaux que vous écoutez</summary>
+  <description>
+    <p>Music worth sharing. Propan Track brings the track title, artist and cover art, when available, together on a single card.</p>
+    <p xml:lang="ru">Музыка, которой хочется поделиться. Propan Track собирает название трека, имя исполнителя и доступную обложку в одну карточку.</p>
+    <p xml:lang="de">Musik, die man teilen möchte. Propan Track zeigt Titel und Interpret zusammen mit dem Cover auf einer Karte, sofern ein Cover verfügbar ist.</p>
+    <p xml:lang="es">Música que quieres compartir. Propan Track reúne en una tarjeta el título de la canción, el artista y la portada, si está disponible.</p>
+    <p xml:lang="fr">De la musique à partager. Propan Track réunit sur une carte le titre du morceau, le nom de l’artiste et la pochette, si elle est disponible.</p>
+    <p>Paste the card into a message or save it as a PNG. If your player or browser provides a link to the track, you can copy that too.</p>
+    <p xml:lang="ru">Скопируйте карточку в сообщение или сохраните её как PNG. Если плеер или браузер передаёт ссылку на трек, её тоже можно скопировать.</p>
+    <p xml:lang="de">Füge die Karte in eine Nachricht ein oder speichere sie als PNG. Wenn dein Player oder Browser einen Link zum Titel bereitstellt, kannst du ihn ebenfalls kopieren.</p>
+    <p xml:lang="es">Pega la tarjeta en un mensaje o guárdala como PNG. Si tu reproductor o navegador proporciona un enlace a la canción, también puedes copiarlo.</p>
+    <p xml:lang="fr">Collez la carte dans un message ou enregistrez-la au format PNG. Si votre lecteur ou votre navigateur fournit un lien vers le morceau, vous pouvez aussi le copier.</p>
+  </description>
+</component>

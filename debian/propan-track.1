@@ -1,0 +1,55 @@
+.TH PROPAN-TRACK 1 "December 2026" "Propan Track" "User Commands"
+.SH NAME
+propan-track \- copy the current track as text or a PNG card
+.SH SYNOPSIS
+.B propan-track
+.br
+.B propan-track \-\-version
+.br
+.B propan-track \-\-diagnose\-launch
+.br
+.B propan-track \-\-help
+.SH DESCRIPTION
+.B propan-track
+reads track information from MPRIS players on the session bus.
+With no arguments it opens the application or requests that the desktop
+show the existing window.
+If the header shows a source menu, select a player there to override
+automatic selection.
+.PP
+Copy the artist and title, copy a track link if available, or copy or
+save a 1920 by 1080 PNG card.
+The cover art can also be saved separately.
+Edits affect the displayed card only.
+The application does not change media files or control playback.
+.SH OPTIONS
+.TP
+.B \-\-version
+Print the application version and exit.
+Use dpkg-query(1) to check the Debian package revision.
+.TP
+.B \-\-diagnose\-launch
+Print the application ID, version, launch mode, Python and module paths,
+and source revision if available, then exit.
+The installed package normally reports an unknown revision.
+Review local paths before sharing this output.
+.TP
+.B \-\-help
+Show the standard application help and exit.
+.SH ENVIRONMENT
+The graphical interface needs a desktop session with a session bus.
+A compatible player or browser must expose MPRIS metadata.
+The optional GNOME keyboard shortcut requires
+.B gtk-launch
+and the GNOME settings daemon.
+A shortcut can persist after package removal.
+Disable it in the application before uninstalling if it is no longer needed.
+.SH PRIVACY
+Cover art may be read from local files or fetched automatically over
+HTTP or HTTPS using a URL supplied by the player.
+The remote server can see the request, including URL parameters.
+Opening a link or searching in the browser requires a user action.
+Save PNGs in a private folder where others cannot create or change files.
+.SH SEE ALSO
+.BR dpkg-query (1),
+.BR gtk-launch (1)
