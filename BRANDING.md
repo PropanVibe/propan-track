@@ -22,4 +22,4 @@ These terms apply only to rights the rights holder can grant. They preserve uses
 
 You may copy and share unmodified official Propan Track releases and their corresponding source archives with the wing intact, including through mirrors. Keep all notices and comply with the applicable software licenses. This permission applies to the original releases, including their embedded graphics.
 
-For written permission, contact PropanVibe at propanvibe@gmail.com.
+For written permission, [contact the developer](https://propanvibe.github.io/#contact).

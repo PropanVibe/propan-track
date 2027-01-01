@@ -126,7 +126,7 @@ Track uses libraries provided by your Linux distribution. Install security updat
 
 You decide whether to install and use Track. It is provided “as is”, without warranty, to the extent permitted by applicable law. See [sections 6 and 7 of MPL-2.0](LICENSE).
 
-To report a possible vulnerability, email [propanvibe@gmail.com](mailto:propanvibe@gmail.com) with the subject “Propan Track security”. Include the version and a brief description. Keep details out of public discussions. Leave out passwords, tokens, personal files and full logs. Agree on a way to share sensitive information first.
+To report a possible vulnerability, send a private email to the address on the [contact page](https://propanvibe.github.io/#contact) with the subject “Propan Track security”. Include the version and a brief description. Keep details out of public discussions. Leave out passwords, tokens, personal files and full logs. Agree on a way to share sensitive information first.
 
 </details>
 
@@ -146,7 +146,7 @@ In **About**, you can copy the version or choose **Source code** to open the [pr
 
 </details>
 
-For feedback, bug reports and permission requests, email [PropanVibe](mailto:propanvibe@gmail.com). Include the app version and your desktop environment for bug reports. Remove private file paths and media links from logs before sharing.
+For feedback, bug reports and permission requests, [contact the developer](https://propanvibe.github.io/#contact). Include the app version and your desktop environment for bug reports. Remove private file paths and media links from logs before sharing.
 
 ## License
 
